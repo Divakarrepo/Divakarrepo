@@ -33,7 +33,7 @@ I'm building my career in DevOps through hands-on practice, technical documentat
 * Documented lab execution results and terminal screenshots.
 * Maintained hands-on learning documentation using GitHub.
 * Practised Linux file permissions using `chmod`, `ls -l`, and `stat`, including numeric and symbolic permission changes.
-
+* Practised Linux log troubleshooting using `grep`, `wc`, line-number filtering, context searches, and output redirection.
 
 ### 📚 My Learning Approach
 
