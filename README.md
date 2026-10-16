@@ -35,6 +35,24 @@ I'm building my career in DevOps through hands-on practice, technical documentat
 * Practised Linux file permissions using `chmod`, `ls -l`, and `stat`, including numeric and symbolic permission changes.
 * Practised Linux log troubleshooting using `grep`, `wc`, line-number filtering, context searches, and output redirection.
 
+### 2. Bash Scripting – Linux Administration & DevOps
+
+### Daily_automatic_backup
+
+### Overview
+
+This Bash script creates a compressed backup archive of the `linux-lab` directory in the user's home directory. The archive filename includes a timestamp to distinguish backup versions. The script also displays the backup location and lists the files in the backup destination.
+
+**Script:** [Daily Automatic Backup](https://github.com/Divakarrepo/linux-admin-labs/blob/main/labs/bash-scripting/daily_automatic_backup.sh)
+
+### Disk_usage_alert
+
+### Overview
+
+This Bash script checks the disk usage of the root filesystem (`/`) and compares it against a configured threshold. When disk usage reaches or exceeds the threshold, the script displays an alert and attempts to send an email using `msmtp`. Otherwise, it displays a message indicating that disk usage is below the threshold.
+
+**Script:** [Disk Usage Alert](https://github.com/Divakarrepo/linux-admin-labs/blob/main/labs/bash-scripting/disk_usage_alert.sh)
+
 ### 📚 My Learning Approach
 
 * Learn the fundamentals
