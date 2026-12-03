@@ -1,8 +1,8 @@
 # Hi, I'm Divakar 👋
 
-## DevOps Engineer | Learning by Building
+## Junior cloud Engineer | Learning by Building
 
-I'm building my career in DevOps through hands-on practice, technical documentation, and automation projects.
+I'm building my career in Cloud & DevOps through hands-on practice, technical documentation, and automation projects.
 
 ### 🛠️ Technologies I'm Learning
 
@@ -17,10 +17,12 @@ I'm building my career in DevOps through hands-on practice, technical documentat
 
 ### 🎯 Current Focus
 
+* AWS Cloud services
+* AWS Cloud projects
 * Practicing Linux commands and system administration
 * Writing Bash scripts to automate repetitive tasks
 * Documenting my technical learning on GitHub
-* Building practical DevOps projects step by step
+* Building practical Cloud & DevOps projects step by step
 
 ### 📂 My Projects
 
@@ -65,6 +67,7 @@ This Bash script checks the disk usage of the root filesystem (`/`) and compares
 
 * GitHub: https://github.com/Divakarrepo
 * LinkedIn: www.linkedin.com/in/divakar-palanisamy-817228183
+* Naukri: 
 
 ---
 
